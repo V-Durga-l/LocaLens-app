@@ -1,0 +1,24 @@
+name: locaLens
+description: A local guide app for finding nearby places and emergency services.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.0.0
+  speech_to_text: ^7.3.0
+  shared_preferences: ^2.0.0
+  share_plus: ^7.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
