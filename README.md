@@ -1,4 +1,4 @@
-# locallens
+# LocaLens
 
 A new Flutter project.
 
